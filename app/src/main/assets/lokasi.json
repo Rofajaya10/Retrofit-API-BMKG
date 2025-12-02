@@ -1,0 +1,26 @@
+[
+  {
+    "code": "62",
+    "name": "Kalimantan Tengah",
+    "kabupaten": [
+      {
+        "code": "62.01",
+        "name": "Kotawaringin Barat",
+        "kecamatan": [
+          {
+            "code": "62.01.02",
+            "name": "Arut Selatan",
+            "desa": [
+              { "code": "62.01.02.1006", "name": "Sidorejo" },
+              { "code": "62.01.02.1007", "name": "Raja" },
+              { "code": "62.01.02.1008", "name": "Raja Seberang" },
+              { "code": "62.01.02.1003", "name": "Mendawai" },
+              { "code": "62.01.02.1005", "name": "Madurejo" },
+              { "code": "62.01.02.2004", "name": "Pasir Panjang" }
+            ]
+          }
+        ]
+      }
+    ]
+  }
+]
